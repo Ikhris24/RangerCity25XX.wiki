@@ -3,7 +3,7 @@
 ![Tokyo-Japan](https://github.com/Ikhris24/UntitledQuakeSPMap/assets/127458074/51267643-f540-4dd4-bc15-f1cf809938ae)
 
 ## Explanation
-These images will connect to my map by combining the grungy industrial colors from Quake, and the eye-catching cities that provides different color LEDs. The locations ensure that my theme and layout of the map match closely to real world locations like these pictures.
+These images will connect to my map by combining the grungy industrial colors from Quake, and the eye-catching cities that provides different color LEDs. The locations ensure that my theme and layout of the map match closely to real world locations like these pictures.    
 
 # Game References
 ![211875-neokobecity](https://github.com/Ikhris24/UntitledQuakeSPMap/assets/127458074/a74c71d9-f167-4104-9a5d-fd873713828c)
