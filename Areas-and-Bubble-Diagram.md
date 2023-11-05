@@ -1,1 +1,0 @@
-(TODO: Talk about the areas, select 5 areas, give them narrative purposes, and add subheading)
