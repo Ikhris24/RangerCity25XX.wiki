@@ -1,2 +1,2 @@
 # Homepage
-Welcome to the UntitledQuakeSPMap wiki!
+Welcome to the Ranger City 25XX wiki!
